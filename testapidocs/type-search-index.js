@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"fr.tiogars.architecture.select.services","l":"AbstractSelectServiceTest"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"}];updateSearchResults();

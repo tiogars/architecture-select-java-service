@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"fr.tiogars.architecture.select.services","c":"AbstractSelectServiceTest","l":"AbstractSelectServiceTest()","u":"%3Cinit%3E()"}];updateSearchResults();

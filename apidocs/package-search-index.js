@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"fr.tiogars.architecture.select.models"},{"l":"fr.tiogars.architecture.select.services"}];updateSearchResults();
