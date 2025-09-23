@@ -5,6 +5,7 @@ import java.util.List;
 
 /**
  * Class representing a response for selecting entities.
+ * @param <SelectOption> the type of select option
  */
 public class SelectResponse<SelectOption extends AbstractSelectOption> {
 
@@ -21,9 +22,8 @@ public class SelectResponse<SelectOption extends AbstractSelectOption> {
     }
 
     /**
-     * Constructor to initialize the response with a list of select options.
-     *
-     * @param rows the list of select options
+     * Get the list of select options.
+     * @return the list of select options
      */
     public List<SelectOption> getRows() {
         return rows;

@@ -16,6 +16,9 @@ import fr.tiogars.architecture.select.models.AbstractSelectOption;
 import fr.tiogars.architecture.select.models.SelectRequest;
 import fr.tiogars.architecture.select.models.SelectResponse;
 
+/**
+ * Unit tests for AbstractSelectService.
+ */
 public class AbstractSelectServiceTest {
 
     // Dummy entity, model, and select option for testing
@@ -102,6 +105,13 @@ public class AbstractSelectServiceTest {
 
     DummyRepository repo;
     DummySelectService service;
+
+    /**
+     * Default constructor
+     */
+    public AbstractSelectServiceTest() {
+        // No initialization needed here
+    }
 
     // Implémentation concrète configurable pour DummyRepository
     static class DummyRepositoryImpl implements DummyRepository {

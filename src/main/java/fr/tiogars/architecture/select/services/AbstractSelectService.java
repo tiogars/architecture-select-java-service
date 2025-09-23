@@ -12,6 +12,10 @@ import fr.tiogars.architecture.select.models.SelectResponse;
 /**
  * Abstract class for select services that provides a common structure
  * for selecting entities and converting them to models.
+ * @param <Entity> the type of entity
+ * @param <Model> the type of model
+ * @param <SelectOption> the type of select option
+ * @param <SelectRepository> the type of repository
  */
 public abstract class AbstractSelectService<Entity, Model, SelectOption extends AbstractSelectOption, SelectRepository extends CrudRepository<Entity, Long>> {
 
