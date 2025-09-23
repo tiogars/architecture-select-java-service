@@ -1,5 +1,3 @@
-# java-public-lib
+# Architecture Select Service
 
-Template to create a java libary to publish in github registry
-
-[![Build and test](https://github.com/tiogars/java-public-lib/actions/workflows/build.yml/badge.svg)](https://github.com/tiogars/java-public-lib/actions/workflows/build.yml)
+This project provides a framework for creating and managing selection services in a microservices architecture.
